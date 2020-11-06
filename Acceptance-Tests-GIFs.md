@@ -2,5 +2,5 @@ To simplify how acceptance tests can be checked, we made gifs to show how they w
 - US-117: Display Stock Price
 
 ## US-117: Display Stock Price 
-Link to the [acceptance test](https://github.com/DPigeon/Money-Tree/issues/117)
-***add the gif here when it's done***
+Link to the [acceptance test](https://github.com/DPigeon/Money-Tree/issues/117)<br>
+![Display Stock E2E Test](https://media.giphy.com/media/vtFzqrbnDtVrh7gThj/giphy.gif)
