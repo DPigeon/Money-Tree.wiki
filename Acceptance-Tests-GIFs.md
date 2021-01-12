@@ -2,6 +2,8 @@ To simplify how acceptance tests can be checked, we made gifs to show how they w
 - US-117: Display Stock Price
 - US-39: Display Stock Industry
 - US-19: Create Account
+- US-20: Account Login
+- US-21: Account Logout
 
 ## US-117: Display Stock Price 
 Link to the [acceptance test](https://github.com/DPigeon/Money-Tree/issues/117)<br>
@@ -12,5 +14,13 @@ Link to the [acceptance test](https://github.com/DPigeon/Money-Tree/issues/39)<b
 ![Display Industry E2E test](https://media.giphy.com/media/3F2tzcwAu5UBMtHxpc/giphy.gif)
 
 ## US-19: Create Account
-Link to the [acceptance test](https://github.com/DPigeon/Money-Tree/issues/19)
+Link to the [acceptance test](https://github.com/DPigeon/Money-Tree/issues/19)<br>
 ![Display Industry E2E test](https://media.giphy.com/media/VsIBThlj8QkxVKsDBK/giphy.gif) 
+
+## US-20: Account Login
+Link to the [acceptance test](https://github.com/DPigeon/Money-Tree/issues/20)<br>
+![Display Industry E2E test]() 
+
+## US-21: Account Logout
+Link to the [acceptance test](https://github.com/DPigeon/Money-Tree/issues/21)<br>
+![Display Industry E2E test]() 
