@@ -19,8 +19,8 @@ Link to the [acceptance test](https://github.com/DPigeon/Money-Tree/issues/19)<b
 
 ## US-20: Account Login
 Link to the [acceptance test](https://github.com/DPigeon/Money-Tree/issues/20)<br>
-![Display Industry E2E test]() 
+![Display Industry E2E test](https://media.giphy.com/media/veqEWoUVEsiKG8agOJ/giphy.gif) 
 
 ## US-21: Account Logout
 Link to the [acceptance test](https://github.com/DPigeon/Money-Tree/issues/21)<br>
-![Display Industry E2E test]() 
+![Display Industry E2E test](https://media.giphy.com/media/lfnVsfIQDKnlpc5XaA/giphy.gif) 
