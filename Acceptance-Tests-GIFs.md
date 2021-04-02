@@ -33,3 +33,7 @@ Link to the [acceptance test](https://github.com/DPigeon/Money-Tree/issues/38)<b
 ## US-79: Display Leaderboard
 Link to the [acceptance test](https://github.com/DPigeon/Money-Tree/issues/79)<br>
 ![Display Industry E2E test](https://media.giphy.com/media/3R91rEGxCh1DAIivPR/giphy.gif) 
+
+## US-27: Edit Profile
+Link to the [acceptance test](https://github.com/DPigeon/Money-Tree/issues/27)<br>
+![Display Industry E2E test](https://media.giphy.com/media/5d9I869t8ozhs9eKSX/giphy.gif) 
