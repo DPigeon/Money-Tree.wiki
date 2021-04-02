@@ -29,3 +29,7 @@ Link to the [acceptance test](https://github.com/DPigeon/Money-Tree/issues/21)<b
 ## US-38: Display Fundamental Statistics
 Link to the [acceptance test](https://github.com/DPigeon/Money-Tree/issues/38)<br>
 ![Display Industry E2E test](https://media.giphy.com/media/QeKOyaepbpmkTXf0Bd/giphy.gif) 
+
+## US-79: Display Leaderboard
+Link to the [acceptance test](https://github.com/DPigeon/Money-Tree/issues/79)<br>
+![Display Industry E2E test](https://media.giphy.com/media/3R91rEGxCh1DAIivPR/giphy.gif) 
