@@ -37,3 +37,7 @@ Link to the [acceptance test](https://github.com/DPigeon/Money-Tree/issues/79)<b
 ## US-27: Edit Profile
 Link to the [acceptance test](https://github.com/DPigeon/Money-Tree/issues/27)<br>
 ![Display Industry E2E test](https://media.giphy.com/media/5d9I869t8ozhs9eKSX/giphy.gif) 
+
+## US-24: Follow / Unfollow users
+Link to the [acceptance test](https://github.com/DPigeon/Money-Tree/issues/24)<br>
+![Display Industry E2E test](https://media.giphy.com/media/zUwNvTrwGPyRrEjhn4/giphy.gif) 
