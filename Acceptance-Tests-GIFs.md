@@ -66,8 +66,26 @@ Link to the [acceptance test](https://github.com/DPigeon/Money-Tree/issues/23)<b
 Link to the [acceptance test](https://github.com/DPigeon/Money-Tree/issues/13)<br>
 ![Display Industry E2E test](https://media.giphy.com/media/xF4vO6ZNgZcRJNrutX/giphy.gif)
 
-## US-61: Notify user when order changes
+## US-61: Notify User When Order Changes
 Link to the [acceptance test](https://github.com/DPigeon/Money-Tree/issues/61)<br>
 ![Display Industry E2E test](https://media.giphy.com/media/xF4vO6ZNgZcRJNrutX/giphy.gif)
+
+## US-33: Display Stock Time Series Graph
+Link to the [acceptance test](https://github.com/DPigeon/Money-Tree/issues/33)<br>
+![Display Industry E2E test](https://media.giphy.com/media/2nIfK3sqX1GwMFHH1I/giphy.gif)
+
+## US-80: Update User Score After Sell Transaction
+Link to the [acceptance test](https://github.com/DPigeon/Money-Tree/issues/80)<br>
+![Display Industry E2E test](https://media.giphy.com/media/RIreQpVX8ibjL5CgQy/giphy.gif)
+
+## US-26: Update User Score After Sell Transaction
+Link to the [acceptance test](https://github.com/DPigeon/Money-Tree/issues/26)<br>
+![Display Industry E2E test](https://media.giphy.com/media/fFpLhQ6FKqSBfO6BJV/giphy.gif)
+
+## US-25: View Number of Followers
+Link to the [acceptance test](https://github.com/DPigeon/Money-Tree/issues/25)<br>
+![Display Industry E2E test](https://media.giphy.com/media/cdq2nkeTH0Bobc0tPE/giphy.gif)
+
+
 
 
