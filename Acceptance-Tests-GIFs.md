@@ -86,6 +86,12 @@ Link to the [acceptance test](https://github.com/DPigeon/Money-Tree/issues/26)<b
 Link to the [acceptance test](https://github.com/DPigeon/Money-Tree/issues/25)<br>
 ![Display Industry E2E test](https://media.giphy.com/media/cdq2nkeTH0Bobc0tPE/giphy.gif)
 
+## US-17: View User Transactions
+Link to the [acceptance test](https://github.com/DPigeon/Money-Tree/issues/17)<br>
+![Display Industry E2E test](https://media.giphy.com/media/jqwXoQjLOhtqV2Zo7Q/giphy.gif)
 
+## US-60: View Status of Order
+Link to the [acceptance test](https://github.com/DPigeon/Money-Tree/issues/60)<br>
+![Display Industry E2E test](https://media.giphy.com/media/jqwXoQjLOhtqV2Zo7Q/giphy.gif)
 
 
