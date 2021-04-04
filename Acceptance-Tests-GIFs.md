@@ -40,4 +40,8 @@ Link to the [acceptance test](https://github.com/DPigeon/Money-Tree/issues/27)<b
 
 ## US-24: Follow / Unfollow users
 Link to the [acceptance test](https://github.com/DPigeon/Money-Tree/issues/24)<br>
-![Display Industry E2E test](https://media.giphy.com/media/zUwNvTrwGPyRrEjhn4/giphy.gif) 
+![Display Industry E2E test](https://media.giphy.com/media/zUwNvTrwGPyRrEjhn4/giphy.gif)
+
+## US-56: Place Limit Buy Order
+Link to the [acceptance test](https://github.com/DPigeon/Money-Tree/issues/56)<br>
+![Display Industry E2E test](https://media.giphy.com/media/3tmIctAAa6KorxqZtE/giphy.gif) 
