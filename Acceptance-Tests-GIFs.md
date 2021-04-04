@@ -44,4 +44,30 @@ Link to the [acceptance test](https://github.com/DPigeon/Money-Tree/issues/24)<b
 
 ## US-56: Place Limit Buy Order
 Link to the [acceptance test](https://github.com/DPigeon/Money-Tree/issues/56)<br>
-![Display Industry E2E test](https://media.giphy.com/media/3tmIctAAa6KorxqZtE/giphy.gif) 
+![Display Industry E2E test](https://media.giphy.com/media/3tmIctAAa6KorxqZtE/giphy.gif)
+
+## US-57: Place Limit Sell Order
+Link to the [acceptance test](https://github.com/DPigeon/Money-Tree/issues/57)<br>
+![Display Industry E2E test](https://media.giphy.com/media/F7cmAxWiNTtQiCI8G5/giphy.gif)
+
+## US-55: Place Market Buy Order
+Link to the [acceptance test](https://github.com/DPigeon/Money-Tree/issues/55)<br>
+![Display Industry E2E test](https://media.giphy.com/media/yMkMWRFjLCOc57wBIH/giphy.gif) 
+
+## US-58: Place Market Sell Order
+Link to the [acceptance test](https://github.com/DPigeon/Money-Tree/issues/58)<br>
+![Display Industry E2E test](https://media.giphy.com/media/oXVFneEftigsCYBq1a/giphy.gif) 
+
+## US-23: Search User by Username
+Link to the [acceptance test](https://github.com/DPigeon/Money-Tree/issues/23)<br>
+![Display Industry E2E test](https://media.giphy.com/media/48sRU5TUvrezt6IzIF/giphy.gif)
+
+## US-13: Show User Owned Stocks
+Link to the [acceptance test](https://github.com/DPigeon/Money-Tree/issues/13)<br>
+![Display Industry E2E test](https://media.giphy.com/media/xF4vO6ZNgZcRJNrutX/giphy.gif)
+
+## US-61: Notify user when order changes
+Link to the [acceptance test](https://github.com/DPigeon/Money-Tree/issues/61)<br>
+![Display Industry E2E test](https://media.giphy.com/media/xF4vO6ZNgZcRJNrutX/giphy.gif)
+
+
