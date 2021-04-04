@@ -5,6 +5,22 @@ To simplify how acceptance tests can be checked, we made gifs to show how they w
 - US-20: Account Login
 - US-21: Account Logout
 - US-38: Display Fundamental Statistics
+- US-79: Display Leaderboard
+- US-27: Edit Profile
+- US-24: Follow / Unfollow users
+- US-56: Place Limit Buy Order
+- US-57: Place Limit Sell Order
+- US-55: Place Market Buy Order
+- US-58: Place Market Sell Order
+- US-23: Search User by Username
+- US-13: Show User Owned Stocks
+- US-61: Notify User When Order Changes
+- US-33: Display Stock Time Series Graph
+- US-80: Update User Score After Sell Transaction
+- US-26: Update User Score After Sell Transaction
+- US-25: View Number of Followers
+- US-17: View User Transactions
+- US-60: View Status of Order
 
 ## US-117: Display Stock Price 
 Link to the [acceptance test](https://github.com/DPigeon/Money-Tree/issues/117)<br>
