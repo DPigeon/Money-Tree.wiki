@@ -21,6 +21,10 @@ To simplify how acceptance tests can be checked, we made gifs to show how they w
 - US-25: View Number of Followers
 - US-17: View User Transactions
 - US-60: View Status of Order
+- US-16: View Profile Value Over Time
+- US-28: View Timeline of News from Followers
+- US-40: View 'List of Top Investors' For a Given Stock
+- US-42: View 'People who own this stock also own' Information
 
 ## US-117: Display Stock Price 
 Link to the [acceptance test](https://github.com/DPigeon/Money-Tree/issues/117)<br>
@@ -109,5 +113,23 @@ Link to the [acceptance test](https://github.com/DPigeon/Money-Tree/issues/17)<b
 ## US-60: View Status of Order
 Link to the [acceptance test](https://github.com/DPigeon/Money-Tree/issues/60)<br>
 ![Display Industry E2E test](https://media.giphy.com/media/jqwXoQjLOhtqV2Zo7Q/giphy.gif)
+
+## US-16: View Profile Value Over Time
+Link to the [acceptance test](https://github.com/DPigeon/Money-Tree/issues/16)<br>
+![Display Industry E2E test](https://media.giphy.com/media/s52NLnKJTi6StUgDpQ/giphy.gif)
+
+## US-28: View Timeline of News from Followers
+Link to the [acceptance test](https://github.com/DPigeon/Money-Tree/issues/28)<br>
+![Display Industry E2E test](https://media.giphy.com/media/U6JXqwBfk2z515VJri/giphy.gif)
+
+## US-40: View 'List of Top Investors' For a Given Stock
+Link to the [acceptance test](https://github.com/DPigeon/Money-Tree/issues/40)<br>
+![Display Industry E2E test](https://media.giphy.com/media/ueKDtrakFMyBPymL9G/giphy.gif)
+
+## US-42: View 'People who own this stock also own' Information
+Link to the [acceptance test](https://github.com/DPigeon/Money-Tree/issues/42)<br>
+![Display Industry E2E test](https://media.giphy.com/media/ueKDtrakFMyBPymL9G/giphy.gif)
+
+
 
 
