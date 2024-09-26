@@ -2,6 +2,11 @@ Welcome to the Money-Tree wiki!
 
 A web app that encourages good investing practices.
 
+- Frontend: Angular, Typescript
+- Backend: Java
+- Database: Neo4j
+- DevOps: Docker & GitHub Actions
+
 ![LoginPage](https://github.com/user-attachments/assets/a6a0d3b3-fb56-4819-a782-afab97e21aaa)
 
 ![Homepage](https://github.com/user-attachments/assets/746d2347-a325-4225-a243-8134b57a6f89)
